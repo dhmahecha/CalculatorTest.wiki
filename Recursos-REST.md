@@ -28,3 +28,6 @@
 |totalRegistros|Integer|true||
 |estampaTiempo|String|true||
 |mensajes|Array[Mensaje]|false||
+
+
+[https://uniandes-my.sharepoint.com/personal/dh_mahecha_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=43abd954b8b448e6a555f16d94ca3b8d&e=Adi1lm](OpenApi 3.1 contract)
