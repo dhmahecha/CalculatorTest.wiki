@@ -8,5 +8,5 @@
 ## Diseño de la API
 - [[Recursos REST]]
 
-## Diseño de la Aaplicación
-- [[Recursos REST]]
+## [[Diseño de la Aplicación]]
+
