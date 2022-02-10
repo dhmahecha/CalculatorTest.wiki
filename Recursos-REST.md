@@ -31,4 +31,4 @@
 
 A continuación se adjunta el contrato en especificación OpenApi 3.1:
 
-[OpenApi 3.1 contract](https://uniandes-my.sharepoint.com/personal/dh_mahecha_uniandes_edu_co/_layouts/15/download.aspx?UniqueId=43abd954b8b448e6a555f16d94ca3b8d&e=H9PNFa)
+[OpenApi 3.1 contract](https://drive.google.com/file/d/1S_J6RUD54__-rs9UJ9_qqlofipWx14io/view?usp=sharing)
