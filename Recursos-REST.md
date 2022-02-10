@@ -12,3 +12,19 @@
 | ------------- |:-------------:|-------------|-------------|
 |operation|String|true|(ADDITION, SUBSTRACTION, MULTIPLICATION, DIVISION, POWER)|
 |operands|Array[double]|true||
+
+#### Mensaje
+|Attribute|Type|Required|Enum|
+| ------------- |:-------------:|-------------|-------------|
+|tipo|String|true|(INFO, WARNING, ERROR, FATAL)|
+|codigo|Integer|true||
+|mensaje|String|true||
+|descripcion|String|true||
+
+#### Respuesta
+|Attribute|Type|Required|Enum|
+| ------------- |:-------------:|-------------|-------------|
+|resultados|Array[object]|false|(INFO, WARNING, ERROR, FATAL)|
+|totalRegistros|Integer|true||
+|estampaTiempo|String|true||
+|mensajes|Array[Mensaje]|false||
